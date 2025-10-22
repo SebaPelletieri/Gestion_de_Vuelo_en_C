@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="main.c" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="-2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="111065" topLine="1039" />
+		</Cursor>
+		<Folding>
+			<Collapse line="774" />
+			<Collapse line="805" />
+			<Collapse line="898" />
+			<Collapse line="916" />
+			<Collapse line="937" />
+			<Collapse line="958" />
+			<Collapse line="1846" />
+			<Collapse line="1953" />
+			<Collapse line="1966" />
+			<Collapse line="2117" />
+			<Collapse line="2149" />
+			<Collapse line="2181" />
+			<Collapse line="2239" />
+			<Collapse line="2258" />
+			<Collapse line="2289" />
+			<Collapse line="2312" />
+			<Collapse line="2323" />
+			<Collapse line="2343" />
+			<Collapse line="2497" />
+			<Collapse line="2505" />
+			<Collapse line="2519" />
+			<Collapse line="2527" />
+			<Collapse line="2544" />
+		</Folding>
+	</File>
+	<File name="pila.c" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1007" topLine="16" />
+		</Cursor>
+	</File>
+</CodeBlocks_layout_file>

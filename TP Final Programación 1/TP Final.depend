@@ -1,0 +1,94 @@
+# depslib dependency file v1.0
+1490112217 source:c:\users\seba\documents\programación i\tp final\pila.c
+	"pila.h"
+
+1490112217 c:\users\seba\documents\programación i\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1718000782 source:c:\users\seba\documents\programación i\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pila.h"
+	<math.h>
+
+1719353664 source:c:\users\laufe\desktop\programacion\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pila.h"
+	<math.h>
+	<time.h>
+
+1719351984 c:\users\laufe\desktop\programacion\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1719351984 source:c:\users\laufe\desktop\programacion\tp final\pila.c
+	"pila.h"
+
+1719275782 source:c:\users\seba\downloads\tp final\pila.c
+	"pila.h"
+
+1719266942 c:\users\seba\downloads\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1719351468 source:c:\users\seba\downloads\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pila.h"
+	<math.h>
+	<time.h>
+
+1719248365 source:c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pila.h"
+	<math.h>
+
+1719241714 c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1719241714 source:c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\tp final\pila.c
+	"pila.h"
+
+315543600 source:c:\users\usuario\desktop\tp final-20240619t185021z-001\tp final\pila.c
+	"pila.h"
+
+315543600 c:\users\usuario\desktop\tp final-20240619t185021z-001\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1718824970 source:c:\users\usuario\desktop\tp final-20240619t185021z-001\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pila.h"
+	<math.h>
+
+1719189867 source:c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\nueva carpeta\tp final\pila.c
+	"pila.h"
+
+1719189867 c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\nueva carpeta\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1719279641 source:c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\programación 1\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pila.h"
+	<math.h>
+
+1719266942 c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\programación 1\tp final\pila.h
+	<stdio.h>
+	<malloc.h>
+
+1719275782 source:c:\users\roxana\desktop\estefania\utn\primer cuatrimestre\programacion\proyectos\programación 1\tp final\pila.c
+	"pila.h"
+
